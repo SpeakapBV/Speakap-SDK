@@ -8,7 +8,7 @@ use Speakap\Date\ExtendedDateTime;
 /**
  * Speakap 2014
  */
-class SignedRequestTest extends \PHPUnit_Framework_TestCase
+class SignedRequestTest extends \PHPUnit\Framework\TestCase
 {
     /**
      * @dataProvider invalidWindowProvider
