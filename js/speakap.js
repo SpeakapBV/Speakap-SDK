@@ -591,7 +591,7 @@
             this.doHandshake = this._call("handshake", { signedRequest: this.signedRequest }, {
                 context: this,
                 expectResult: true
-            }).then(function(result) {
+            }).done(function(result) {
                 this.token = result.token;
             });
         }
